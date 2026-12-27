@@ -1,0 +1,18 @@
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code temporary files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Power BI temporary backup files
+*.pbix~
+*.pbit~

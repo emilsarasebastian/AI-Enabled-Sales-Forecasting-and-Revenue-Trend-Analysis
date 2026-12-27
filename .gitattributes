@@ -1,0 +1,11 @@
+# Normalize text files to LF
+* text=auto
+
+# Markdown and CSV files
+*.md text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+
+# Git configuration files
+.gitattributes text eol=lf
+.gitignore text eol=lf
